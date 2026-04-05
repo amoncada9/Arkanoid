@@ -1,0 +1,5 @@
+{
+  "name": "Arkanoid Ultra",
+  "description": "A high-performance, retro-modern breakout game with multiple control modes and high score tracking.",
+  "requestFramePermissions": []
+}
